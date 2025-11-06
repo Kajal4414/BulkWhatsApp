@@ -1,0 +1,9 @@
+# Phone Numbers File
+# Add one phone number per line
+# Format: +91 1234567890
+
+# Example numbers:
++910987643245
++910987643245
++910987643245
+
